@@ -1,5 +1,3 @@
-# Discussion about app file format (2020-01-11)
-
 We had a high-level discussion about a new application file format. The .draft format is no longer suitable for the more advanced behaviour that we would want to support.
 
 It would be ideal to have a new format ASAP.
