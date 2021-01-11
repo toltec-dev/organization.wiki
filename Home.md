@@ -80,6 +80,8 @@ Q: will we need .draft and .oxide (or whatever) files forever?
 
 ### Supported program locations
 
+Different locations must be supported based on mechanism of installation (toltec/direct), file spec version (draft/other), etc.
+
 Current
 - /etc/draft
 - /opt/etc/draft
